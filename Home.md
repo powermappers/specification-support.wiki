@@ -26,7 +26,9 @@ The following use `properties` to filter results in a binary fashion: that is, o
 
 [OpenCorporates](http://api.opencorporates.com/documentation/Google-Refine-Reconciliation-API) changes the scoring algorithm based on the `jurisdiction_code` and uses `sample_date` for scoring.
 
-[RDF Refine](http://refine.deri.ie/sparqlReconDocs) lets you customize how you match, but SPARQL doesn't support scoring/ranking of results. Note that the listed [Library of Congress Subject Headings](http://freeyourmetadata.org/reconciliation/) uses RDF Refine.
+[RDF Refine](http://refine.deri.ie/sparqlReconDocs) lets you customize how you match, but SPARQL doesn't support scoring/ranking of results.
+
+The listed [Library of Congress Subject Headings](http://freeyourmetadata.org/reconciliation/) uses RDF Refine.
 
 The following have not been audited:
 
